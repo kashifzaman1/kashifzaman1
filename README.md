@@ -1,16 +1,24 @@
-## Hi there 👋
+# Kashif Zaman
 
-<!--
-**kashifzaman1/kashifzaman1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Full Stack Developer & Team Lead**
 
-Here are some ideas to get you started:
+*Engineering software that scales.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a full stack developer with 3+ years of experience building web applications and enterprise systems. My work brings together modern frontend engineering, backend development, cloud architecture and technical leadership.
+
+## Engineering focus
+
+- Scalable full stack applications and SaaS systems
+- API design, system architecture and microservices
+- Cloud-based infrastructure and software delivery
+- Technical leadership and maintainable engineering practices
+
+## Core technologies
+
+| Frontend | Backend | Cloud |
+| --- | --- | --- |
+| React, Next.js, TypeScript | Node.js, NestJS, TypeScript | AWS |
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/kashifzaman-dev/)
